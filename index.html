@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Center Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>🏋️ Fitness Center Registration</h2>
+    <form id="fitnessForm">
+
+      <!-- Step 1 -->
+      <div class="form-step active">
+        <label>Full Name:</label>
+        <input type="text" required>
+
+        <label>Age:</label>
+        <input type="number" required>
+
+        <label>Gender:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="form-step">
+        <label>Contact Number:</label>
+        <input type="tel" required>
+
+        <label>Email ID:</label>
+        <input type="email" required>
+
+        <label>Address:</label>
+        <textarea required></textarea>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="form-step">
+        <label>Membership Plan:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Monthly</option>
+          <option>Yearly</option>
+        </select>
+
+        <label>Fitness Goal:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Weight Loss</option>
+          <option>Muscle Gain</option>
+          <option>General Fitness</option>
+        </select>
+
+        <label>Medical Conditions (if any):</label>
+        <input type="text">
+
+        <label>Emergency Contact:</label>
+        <input type="tel" required>
+      </div>
+
+      <!-- Buttons -->
+      <div class="form-buttons">
+        <button type="button" id="prevBtn">Previous</button>
+        <button type="button" id="nextBtn">Next</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
